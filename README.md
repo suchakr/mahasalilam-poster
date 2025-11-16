@@ -1,14 +1,22 @@
-**Role:** You are a helpful assistant specializing in generating SVG (Scalable Vector Graphics) code.
+# Mahāsalilam Poster Project
 
-**Objective:** Your task is to generate the complete SVG code for an **A0 poster template**. 
-This template will be opened in a vector editor like Inkscape for final content addition.
+This repository contains documentation and files for an **A0 poster** (841mm × 1189mm) about the **Mahāsalilam**, an ancient Vedāṅga Jyotiṣa text dated to c. 1800 BCE.
 
-The poster must be:
-* **Dimensions:** A0 (841mm wide by 1189mm high).
-* **Layout:** A 3-column layout with a main title block at the top.
-* **Style:** Use simple, internal CSS (in a `<defs><style>` block) to define classes for guide boxes, placeholders, and text, making it easy to edit later.
+## Project Overview
 
-### Poster Subject & Narrative
+**Subject:** The Mahāsalilam text and its scientific validation through astronomical dating.
+
+**Format:** A0 poster designed as SVG code, editable in vector editors like Inkscape.
+
+**Narrative Structure:** "Claim → Proof → Wow" across three columns:
+
+1. **Column 1 (Left)**: "THE TEXT: THE ANCIENT CLAIM" - Introduces the Mahāsalilam and its scientific contents
+2. **Column 2 (Middle)**: "THE PROOF: A PURĀṆIC CLUE" - Equinoctial full moon observations from Brahmāṇḍa Purāṇa with academic paper evidence
+3. **Column 3 (Right)**: "THE 'WOW': A SOPHISTICATED SCIENCE" - Validates the ancient Maghādi astronomical system dating to 1800 BCE
+
+---
+
+## Poster Subject & Narrative
 
 [cite_start]The subject of the poster is the **Mahāsalilam**, an ancient Vedāṅga Jyotiṣa text, and its scientific validation[cite: 1, 14, 295, 296, 306]. The poster's narrative will:
 
@@ -20,14 +28,14 @@ The layout should guide the reader through this "Claim -> Proof -> Wow" story.
 
 ---
 
-### Asset List
+### Asset References
 
-These are the files that will eventually be placed into the template. 
+External files referenced by the poster:
 
-* **Document 1 (Summary):** `./mahasalilam_summary.md`
-* **Document 2 (Paper):** `../cahcblr.github.io/assets/ijhs/01_58_4.pdf`
-* **Figure 1 (Plot):** `../cahc/cahc-utils/presentations/equinoctial-full-moon/bp-equinoctial-full-moon.png`
-* **Figure 2 (Dial):** `../cahc/cahc-utils/jyotisha/images/ms-book/pg26-naks-circle.png`
+* **Content:** `./poster-content.md` (academic content about Mahāsalilam)
+* **Academic Paper:** `../cahcblr.github.io/assets/ijhs/01_58_4.pdf`
+* **Figure 1 (Equinoctial Plot):** `../cahc/cahc-utils/presentations/equinoctial-full-moon/bp-equinoctial-full-moon.png`
+* **Figure 2 (Nakshatra Dial):** `../cahc/cahc-utils/jyotisha/images/ms-book/pg26-naks-circle.png`
 
 ---
 
